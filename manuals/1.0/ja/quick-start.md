@@ -70,6 +70,8 @@ asd [options] alps_file
   -f, --format <format>  出力形式 (html|svg|dot|mermaid)
   -o, --output <file>    出力ファイル (デフォルト: <入力>.html)
   --label <mode>         ラベルモード: id または title
+  --theme <name>         3D 表示のテーマ: botanical（デフォルト）または cosmos
+  --no-3d                HTML に 3D 表示を入れない
   --validate             ALPSプロファイルを検証
   -w, --watch            ウォッチモード（ライブリロード）
   --port <port>          ウォッチモードのCDPポート (デフォルト: 9222)
@@ -77,6 +79,8 @@ asd [options] alps_file
 コマンド：
   merge <base> <source>  ALPSプロファイルをマージ
 ```
+
+生成した HTML には、図の 3D 表示が入っています。`3` キー（または `?mode=3d` を付けて開く）で 3D に入り、`3` か Esc で戻ります。
 
 ## インストール確認
 

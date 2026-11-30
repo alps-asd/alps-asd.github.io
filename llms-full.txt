@@ -1932,6 +1932,8 @@ Options:
   -f, --format <format>  Output format (html|svg|dot|mermaid)
   -o, --output <file>    Output file (default: <input>.html)
   --label <mode>         Label mode: id or title
+  --theme <name>         3D view theme: botanical (default) or cosmos
+  --no-3d                Leave the 3D view out of the HTML
   --validate             Validate ALPS profile
   -w, --watch            Watch mode with live reload
   --port <port>          CDP port for watch mode (default: 9222)
@@ -1939,6 +1941,8 @@ Options:
 Commands:
   merge <base> <source>  Merge ALPS profiles
 ```
+
+The generated HTML includes a 3D view of the diagram: press `3` (or open the page with `?mode=3d`) to enter it, and `3` or Esc to leave.
 
 ## Installation Verification
 
